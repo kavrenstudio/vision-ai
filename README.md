@@ -21,6 +21,12 @@ A hotel manager's day is spread across the phone, the property management system
 | Multi-property service | Central cloud service for several properties |
 | Approval gate | Payments, deletions and outgoing messages wait for human approval |
 
+## Interface
+
+<p align="center"><img src="assets/interface-demo.png" alt="VISION AI — operator console (demo data)" width="100%"></p>
+
+<sub>Operator console: live call transcript, approval queue and daily summary. Shown with demo data only — no real guests, calls or customer information.</sub>
+
 ## Principles
 - **Human approval** for money, deletion and outgoing messages
 - **Privacy first:** guest data stays with the property; servers in Türkiye, KVKK-minded
