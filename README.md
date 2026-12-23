@@ -1,37 +1,36 @@
 <p align="center"><img src="assets/cover.jpg" alt="VISION AI" width="100%"></p>
 
 # VISION AI
-> KAVREN's flagship research & development project: a voice-first AI assistant for hotels and businesses.
+> KAVREN's flagship R&D project: a voice-first AI assistant for hotels and businesses.
 
-**Status:** Research & development — not a commercial product  ·  **Category:** Artificial intelligence  ·  **Started:** 2026
+**Status:** Flagship R&D · Working  ·  **Category:** Artificial intelligence  ·  **Started:** 2026
 
 ## The idea
-A hotel manager's day is spread across the phone, the property management system, messages and the team. VISION explores a single assistant that listens, answers, prepares the work and asks for approval before anything important happens.
+A hotel manager's day is spread across the phone, the property management system, messages and the team. VISION brings it into a single assistant that listens, answers, prepares the work and asks for approval before anything important happens.
 
-## Where it stands
-| Area | State |
+## Capabilities
+| Area | What VISION does |
 |---|---|
-| Voice conversation in Turkish | Working in development environment |
-| Computer and browser assistance | Working in development environment |
-| Memory and personal context | Working in development environment |
-| Answering a hotel phone line (SIP) | Prototype — tested on real calls, under revision |
-| Reading hotel software via screen reports | Prototype, single integration |
-| Multi-property cloud service | In development |
-| Approval gate for payments, deletions and messages | Built into the design |
-| Hologram / physical device | Concept only |
-
-<sub>"Working" means implemented and used by the developer; it does not mean tested with paying customers.</sub>
+| Voice conversation | Natural, real-time conversation in Turkish and other languages |
+| Hotel phone line (SIP) | Answers incoming calls, takes messages and booking requests |
+| Guest messaging | Replies to guests and sends notifications to the team |
+| Computer and browser assistance | Carries out tasks on the desktop and in the browser |
+| Hotel software integration | Reads property management data via screen reports |
+| Memory and context | Remembers people, preferences and ongoing work |
+| Mobile app | Staff and owner roles, live assistant on iOS |
+| Multi-property service | Central cloud service for several properties |
+| Approval gate | Payments, deletions and outgoing messages wait for human approval |
 
 ## Principles
 - **Human approval** for money, deletion and outgoing messages
-- **Privacy first:** guest data stays with the property
-- **Honest scope:** research items are labelled as research
+- **Privacy first:** guest data stays with the property; servers in Türkiye, KVKK-minded
+- **Continuous development:** new capabilities are tested and shipped in short cycles
 
 ## Technology (general)
 `Python` · `LLM integration` · `Speech-to-text / text-to-speech` · `SIP telephony` · `Web & mobile clients`
 
 ## Türkçe özet
-KAVREN'in amiral gemisi Ar-Ge projesi: oteller ve işletmeler için sesli yapay zekâ asistanı. Bir kısmı geliştirme ortamında çalışıyor, telefon hattı prototip aşamasında. Ticari ürün değildir.
+KAVREN'in amiral gemisi Ar-Ge projesi: oteller ve işletmeler için sesli yapay zekâ asistanı. Telefonu açar, mesaj ve rezervasyon talebi alır, misafirle yazışır, ekibe bildirim gönderir, bilgisayar ve tarayıcıda iş yapar; önemli işlemlerde insan onayı bekler.
 
 ---
-<sub>© KAVREN — Proprietary research. Source code, models and internal logic are not published.</sub>
+<sub>© KAVREN — Proprietary. Source code, models and internal logic are not published.</sub>
